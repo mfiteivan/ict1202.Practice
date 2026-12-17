@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1796977490 source:c:\users\dell\onedrive\documents\c_programs\myfirstprogram\main.c
+	<stdio.h>
+	<stdlib.h>
+
